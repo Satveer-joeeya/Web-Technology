@@ -1,0 +1,232 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+.parent {
+    height: 120vh;
+    width: 100vw;
+    background: url('https://alisolanki.github.io/Portfolio/images/bgg.jpg') no-repeat center;
+    background-size: cover;
+    flex-wrap: wrap;
+    margin-bottom: 20%;
+}
+
+.header {
+    height: 60px;
+    width: 120px;
+    padding-left: 2%;
+    background: black;
+    color: rgb(225, 22, 164);
+    display: flex;
+    align-items: center;
+    position: fixed;
+}
+
+.fa-solid + p {
+    color: white;
+    padding-left: 10%;
+    text-shadow: 2px 2px 2px rgb(217, 26, 144);
+}
+
+.main {
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#hello {
+    padding-top: 10%;
+    color: rgb(225, 22, 164);
+    font-size: x-large;
+}
+
+#intro {
+    color: white;
+    font-size: 500%;
+}
+
+.intro {
+    color: rgb(225, 22, 164);
+}
+
+#intro + p {
+    color: white;
+    text-transform: uppercase;
+    font-size: large;
+    word-spacing: 10px;
+}
+
+.link {
+    color: gray;
+}
+
+#about {
+    padding: 2%;
+    margin-top: 20px;
+    color: white;
+    text-decoration: none;
+    border: 2px solid gray;
+}
+
+#about:hover, #hire:hover {
+    border: 2px solid rgb(230, 12, 187);
+}
+
+.footer {
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+    gap: 3%;
+    color: white;
+    position: relative;
+    top: 10%;
+    flex-wrap: wrap;
+}
+.footer > a{
+    color: aliceblue;
+}
+.footer > i:hover,a:hover {
+    color: rgb(230, 12, 187);
+}
+
+.parent1 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.yt {
+    width: 100%;
+    max-width: 700px;
+    position: relative;
+    aspect-ratio: 16/9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.yt iframe {
+    width: 100%;
+    height: 80%;
+}
+
+.upr {
+    width: 70px;
+    height: 80px;
+    background: rgb(230, 12, 187);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 90%;
+    left: 95%;
+}
+
+#ABOUT {
+    margin-top: 40px;
+    color: rgb(230, 12, 187);
+    letter-spacing: 15%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#ABOUT + h2 {
+    margin: 20px 20px 30px;
+    font-size: xx-large;
+    font-family: "poppins-semibold", sans-serif;
+}
+
+.dream {
+    width: 70%;
+    height: 20%;
+    display: flex;
+    color: gray;
+    flex-wrap: wrap;
+}
+
+.dp {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: url('./sketch1758565349630.jpeg') center/cover;
+}
+
+.detail {
+    height: 100%;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile, .skills {
+    padding: 10%;
+    width: 50%;
+    height: 100%;
+    font-family: "poppins-semibold", sans-serif;
+}
+
+.degree, .lang {
+    margin: 10% 0% 15%;
+}
+
+.info {
+    width: 100%;
+    height: 319px;
+    display: flex;
+    flex-direction: column;
+    align-content: space-around;
+}
+
+.info > div {
+    height: 60px;
+}
+
+.info p, .info a, .language p {
+    color: gray;
+    text-decoration: none;
+}
+
+.knowledge > h3 {
+    border-bottom: 5px solid gray;
+    line-height: 3;
+}
+
+.download {
+    height: 100px;
+    width: 60%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 20%;
+}
+
+.download p {
+    width: 100%;
+    padding: 15%;
+    border: 2px solid;
+    font-size: 1.5rem;
+}
+
+.down p {
+    padding: 8%;
+    border: none;
+    background: rgba(24, 5, 5, 0.797);
+    color: aliceblue;
+    text-decoration: none;
+}
+.down a{
+    text-decoration: none;
+}
